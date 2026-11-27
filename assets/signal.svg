@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="160" viewBox="0 0 920 160" role="img" aria-label="What I ship">
+  <rect width="920" height="160" fill="#08090c"/>
+  <rect x="1" y="1" width="918" height="158" fill="none" stroke="#22262d" stroke-width="1"/>
+  <text x="28" y="36" font-family="ui-monospace, Menlo, monospace" font-size="11" fill="#2dd4bf" letter-spacing="2">LIVE SIGNAL · WHAT I SHIP</text>
+
+  <g font-family="Georgia, serif" fill="#f4f1ea">
+    <text x="28" y="78" font-size="22">Open-source patches</text>
+    <text x="330" y="78" font-size="22">Product UI</text>
+    <text x="540" y="78" font-size="22">System design notes</text>
+  </g>
+  <g font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#8b9198">
+    <text x="28" y="104">Node · nanocoder · Mir</text>
+    <text x="330" y="104">Next.js · trackers</text>
+    <text x="540" y="104">Fintech · graphs</text>
+  </g>
+  <circle cx="880" cy="36" r="5" fill="#ff7a3d"/>
+  <text x="820" y="40" font-family="ui-monospace, Menlo, monospace" font-size="10" fill="#ff7a3d" text-anchor="end">ONLINE</text>
+</svg>

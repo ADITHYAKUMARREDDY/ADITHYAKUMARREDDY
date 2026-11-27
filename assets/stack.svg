@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="92" viewBox="0 0 920 92" role="img" aria-label="Tech stack">
+  <defs>
+    <style>
+      .p { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; fill: #e8e4dc; letter-spacing: 0.08em; }
+      .box { fill: #0c0d10; stroke: #2a2e35; stroke-width: 1; }
+    </style>
+  </defs>
+  <rect width="920" height="92" fill="transparent"/>
+  <g>
+    <rect class="box" x="0" y="24" width="86" height="36" rx="2"/>
+    <text class="p" x="43" y="47" text-anchor="middle">REACT</text>
+    <rect class="box" x="96" y="24" width="86" height="36" rx="2"/>
+    <text class="p" x="139" y="47" text-anchor="middle">NEXT</text>
+    <rect class="box" x="192" y="24" width="86" height="36" rx="2"/>
+    <text class="p" x="235" y="47" text-anchor="middle">NODE</text>
+    <rect class="box" x="288" y="24" width="100" height="36" rx="2"/>
+    <text class="p" x="338" y="47" text-anchor="middle">TS</text>
+    <rect class="box" x="398" y="24" width="110" height="36" rx="2"/>
+    <text class="p" x="453" y="47" text-anchor="middle">MONGO</text>
+    <rect class="box" x="518" y="24" width="100" height="36" rx="2"/>
+    <text class="p" x="568" y="47" text-anchor="middle">DOCKER</text>
+    <rect class="box" x="628" y="24" width="86" height="36" rx="2"/>
+    <text class="p" x="671" y="47" text-anchor="middle">AWS</text>
+    <rect class="box" x="724" y="24" width="86" height="36" rx="2"/>
+    <text class="p" x="767" y="47" text-anchor="middle">GIT</text>
+    <rect class="box" x="820" y="24" width="90" height="36" rx="2"/>
+    <text class="p" x="865" y="47" text-anchor="middle">LINUX</text>
+  </g>
+  <line x1="0" y1="70" x2="920" y2="70" stroke="#ff7a3d" stroke-width="2"/>
+</svg>
