@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="56" viewBox="0 0 720 56">
+  <style>
+    .line { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 18px; fill: #2dd4bf; }
+    .cursor { fill: #ff7a59; }
+  </style>
+  <text class="line" x="360" y="34" text-anchor="middle">Building products · shipping OSS · ready for USA</text>
+  <rect class="cursor" x="620" y="18" width="3" height="22" rx="1">
+    <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+  </rect>
+</svg>
